@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Ayuda visual por si Tailwind no está cargando */
+#root { min-height: 100vh; background: #f9fafb; }
